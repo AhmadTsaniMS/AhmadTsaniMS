@@ -1,16 +1,58 @@
-## Hi there 👋
+# Halo semua! Saya Ahmad Tsani Misbahus Syafi' 👋
 
-<!--
-**AhmadTsaniMS/AhmadTsaniMS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Selamat datang di profil GitHub saya! Saya adalah seorang **Full-Stack & Mobile Developer** yang berbasis di Surabaya, Indonesia. Saat ini saya menempuh studi di **Politeknik Elektronika Negeri Surabaya (PENS)** jurusan Teknik Informatika.
 
-Here are some ideas to get you started:
+Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, aplikasi mobile yang interaktif, serta mengelola manajemen event berbasis teknologi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Tentang Saya
+
+- 🔭 **Sedang Fokus Pada**: Pengembangan aplikasi Full-Stack dan optimasi performa Mobile Apps.
+- 🎓 **Edukasi**: Teknik Informatika, Politeknik Elektronika Negeri Surabaya (PENS).
+- 💼 **Minat**: Rekayasa Perangkat Lunak, UI/UX Implementation, & Event Management.
+- ✍️ **Portofolio**: Lihat karya saya di [ahmadtsani.netlify.app](https://netlify.app)
+
+---
+
+### 🛠️ Keahlian & Teknologi
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev" width="48" height="48" alt="Frontend" />
+      <br />Frontend
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev" width="48" height="48" alt="Languages" />
+      <br />Languages
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev" width="48" height="48" alt="Tools" />
+      <br />Tools
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📂 Proyek Unggulan
+
+*   **📦 MedRemaind**: Sistem Manajemen Stok Obat Pribadi berbasis Java untuk memantau ketersediaan dan jadwal konsumsi obat.
+*   **🛒 Website-Store (WashiStore)**: Landing page responsif untuk toko layanan game dan produk digital menggunakan HTML5 & Bootstrap 5.
+*   **🏫 Campus-Expo**: Landing page interaktif untuk event "Smada Campus Invasion" yang mengenalkan jurusan dan fasilitas di PENS.
+
+---
+
+### 🤝 Hubungi Saya
+
+Mari terhubung dan berkolaborasi! Anda bisa menemukan saya di platform berikut:
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Instagram](https://shields.io)](https://instagram.com_)
+
+---
+
+<p align="center">
+  <img src="https://vercel.app" alt="Statistik GitHub AhmadTsaniMS" />
+</p>
