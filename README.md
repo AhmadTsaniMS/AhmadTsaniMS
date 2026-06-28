@@ -11,7 +11,7 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 - 🔭 **Sedang Fokus Pada**: Pengembangan aplikasi Full-Stack dan optimasi performa Mobile Apps.
 - 🎓 **Edukasi**: Teknik Informatika, Politeknik Elektronika Negeri Surabaya (PENS).
 - 💼 **Minat**: Rekayasa Perangkat Lunak, UI/UX Implementation, & Event Management.
-- ✍️ **Portofolio**: Lihat karya saya di [ahmadtsani.netlify.app](https://netlify.app)
+- ✍️ **Portofolio**: Lihat karya saya di [ahmadtsani.netlify.app](https://ahmadtsani.netlify.app/)
 
 ---
 
@@ -36,6 +36,13 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 
 ---
 
+### 🛠️ GitHub Stats
+
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=AhmadTsaniMS&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadTsaniMS&layout=compact&theme=radical)
+
+
 ### 📂 Proyek Unggulan
 
 *   **📦 MedRemaind**: Sistem Manajemen Stok Obat Pribadi berbasis Java untuk memantau ketersediaan dan jadwal konsumsi obat.
@@ -48,8 +55,11 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 
 Mari terhubung dan berkolaborasi! Anda bisa menemukan saya di platform berikut:
 
+
 [![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Instagram](https://shields.io)](https://instagram.com_)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ahmadtsani_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)
+
+
 
 ---
 
