@@ -48,7 +48,7 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 *   **📦 MedRemaind**: Sistem Manajemen Stok Obat Pribadi berbasis Java untuk memantau ketersediaan dan jadwal konsumsi obat.
 *   **🛒 Website-Store (WashiStore)**: Landing page responsif untuk toko layanan game dan produk digital menggunakan HTML5 & Bootstrap 5.
 *   **🏫 Campus-Expo**: Landing page interaktif untuk event "Smada Campus Invasion" yang mengenalkan jurusan dan fasilitas di PENS.
-
+*   **🏫 Portofolio**: Website Portofolio pribadi yang berisi skill dan hasil yang pernah di buat.
 ---
 
 ### 🤝 Hubungi Saya
