@@ -43,6 +43,10 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadTsaniMS&layout=compact&theme=radical)
 
 
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ahmadtsanims&show_icons=true&locale=en" alt="" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadtsanims&" alt="miftasetya" /></p>
+
 ### 📂 Proyek Unggulan
 
 *   **📦 MedRemaind**: Sistem Manajemen Stok Obat Pribadi berbasis Java untuk memantau ketersediaan dan jadwal konsumsi obat.
