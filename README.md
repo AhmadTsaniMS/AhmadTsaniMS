@@ -3,7 +3,6 @@
 <div data-importer="border">
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
-###
 
 # Halo! I am Ahmad Tsani Misbahus Syafi' 👋
 
@@ -23,31 +22,6 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 ---
 
 ### 🛠️ Keahlian & Teknologi
-
-#### Languages
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<br>
----
-
-####
-
-### 🛠️ GitHub Stats
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/ahmadtsanims/ahmadtsanims/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/ahmadtsanims/ahmadtsanims/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
 
 <img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
 
@@ -95,6 +69,10 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 </div>
 
 ###
+
+
+### 🛠️ GitHub Stats
+
 
 <div data-importer="stats" align="center">
   <img src="https://raw.githubusercontent.com/ahmadtsanims/ahmadtsanims/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
