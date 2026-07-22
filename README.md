@@ -97,6 +97,7 @@ Saya memiliki passion yang tinggi dalam membangun aplikasi web yang responsif, a
 - **🏫 Campus-Expo**: Landing page interaktif untuk event "Smada Campus Invasion" yang mengenalkan jurusan dan fasilitas di PENS.
 - **🏫 Portofolio**: Website Portofolio pribadi yang berisi skill dan hasil yang pernah di buat.
 - **🏫 Mini-Siakad**: Aplikasi web Full-Stack PHP Native dengan pendekatan OOP dan Repository Pattern.
+- **📦 Student Data Management**: Program berbasis Command Line Interface (CLI) ini dibuat menggunakan bahasa C untuk mengelola data mahasiswa.
 ---
 
 ### 🤝 Hubungi Saya
